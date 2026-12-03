@@ -1,0 +1,54 @@
+# Python environments and cache
+.venv/
+venv/
+team13_env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Model files - distribute separately
+models/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# External reference corpora
+external_corpora/
+
+# Private feedback database
+*.sqlite3
+*.sqlite
+*.db
+*.db-journal
+
+# Backup files and archives
+app-backup.py
+app_backup_*.py
+app_before_*.py
+*_backup.*
+*.zip
+*.tar.gz
+
+# Temporary files and logs
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Frontend backups
+static/index_backup_*.html
+static/index_before_*.html
+
+# Research evidence pending sharing review
+submission_evidence/

@@ -1,0 +1,5 @@
+﻿model,direction,test_cases,BLEU,chrF++,TER,exact_matches,exact_match_rate_percent,empty_predictions,sentinel_token_predictions
+mt5_untuned,Virac_to_Pandan,225,0.33,5.95,98.29,0,0.0,0,225
+mt5_finetuned,Virac_to_Pandan,225,58.76,76.3,26.69,27,12.0,0,0
+mt5_untuned,Pandan_to_Virac,225,0.72,6.61,97.17,0,0.0,0,225
+mt5_finetuned,Pandan_to_Virac,225,59.11,76.95,26.71,25,11.11,0,0

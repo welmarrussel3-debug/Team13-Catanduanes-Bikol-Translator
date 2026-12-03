@@ -1,0 +1,7 @@
+﻿Epoch,Direction,chrF++,Exact,Incorrect Full Copies,Training Loss,Validation Loss
+1,Virac_to_Pandan,79.44,35,26,1.4462,1.0022
+1,Pandan_to_Virac,77.98,28,37,1.4462,1.0022
+2,Virac_to_Pandan,82.27,49,11,1.1353,0.7937
+2,Pandan_to_Virac,81.31,46,16,1.1353,0.7937
+3,Virac_to_Pandan,83.91,65,5,0.9591,0.6752
+3,Pandan_to_Virac,82.66,52,9,0.9591,0.6752

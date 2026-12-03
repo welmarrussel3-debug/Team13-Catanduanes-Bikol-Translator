@@ -1,0 +1,5 @@
+﻿model,direction,test_cases,BLEU,chrF++,exact_matches,exact_match_rate_percent,source_copy_count,source_copy_rate_percent,mean_latency_ms,median_latency_ms,minimum_latency_ms,maximum_latency_ms,TER
+mt5,Virac_to_Pandan,225,58.76,76.3,27,12.0,45,20.0,2466.69,2378.2,1193.3,4232.9,26.69
+mt5,Pandan_to_Virac,225,59.11,76.95,25,11.11,41,18.22,2451.39,2375.1,1182.4,4049.2,26.71
+nllb,Virac_to_Pandan,225,70.22,82.03,79,35.11,14,6.22,29382.57,27712.8,11996.5,58787.4,20.24
+nllb,Pandan_to_Virac,225,67.17,81.02,57,25.33,21,9.33,20996.12,20338.7,11604.0,33803.7,21.87

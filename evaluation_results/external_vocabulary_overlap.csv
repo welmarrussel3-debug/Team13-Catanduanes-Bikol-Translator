@@ -1,0 +1,5 @@
+﻿Dialect,External Corpus,Dialect Sentences,External Sentences,Dialect Unique Words,External Unique Words,Shared Words,Jaccard Similarity (%),Dialect Vocabulary Coverage (%)
+Virac,Central Bikol,1500,10000,1183,23626,545,2.25,46.07
+Virac,Tagalog,1500,10000,1183,28906,490,1.66,41.42
+Pandan,Central Bikol,1500,10000,1251,23626,529,2.17,42.29
+Pandan,Tagalog,1500,10000,1251,28906,499,1.68,39.89
