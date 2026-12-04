@@ -349,3 +349,131 @@ to the applicable permissions and licenses.
 
 Team 13
 Low-Resource Neural Machine Translation Project
+
+## Instructor Template Reproducibility Supplement
+
+### Required project entry points
+
+- `main.py`: Official FastAPI application entry point.
+- `train.py`: Consolidated mT5 LoRA training implementation.
+- `data/`: Cleaned corpus and dataset splits.
+- `results/`: Evaluation tables and error analysis.
+- `training_source/`: Recovered historical training code.
+
+### Dataset organization
+
+| File | Records |
+|---|---:|
+| data/Team_13_Cleaned_Corpus.csv | 1500 |
+| data/Team_13_Train.csv | 1050 |
+| data/Team_13_Validation.csv | 225 |
+| data/Team_13_Test.csv | 225 |
+
+The existing application file paths are retained for
+compatibility with the deployed translator.
+
+### Local application execution
+
+Follow the Ubuntu WSL dependency and model installation
+instructions above. From the project root, execute:
+
+```bash
+python main.py
+```
+
+Open http://127.0.0.1:8000 in a browser.
+
+The API health endpoint is:
+
+http://127.0.0.1:8000/api/v1/health
+
+### Training script usage
+
+Read-only dataset and configuration verification:
+
+```bash
+python train.py --check
+```
+
+Single GPU optimizer update without saving checkpoints:
+
+```bash
+python train.py --smoke-test
+```
+
+Optional full training of a new mT5 LoRA model:
+
+```bash
+python train.py --train --output-dir new_training_run
+```
+
+Full training requires a GPU and access to the pretrained
+google/mt5-base checkpoint. It is not required to launch
+the existing translator.
+
+### Google Colab GPU setup
+
+Select a T4 GPU runtime. Preserve the installed CUDA
+version of PyTorch.
+
+In the project directory, execute:
+
+```bash
+pip uninstall -y torchao
+pip install -r requirements-colab.txt
+pip uninstall -y gradio gradio-client diffusers hf-gradio
+pip check
+```
+
+The removal commands address conflicts encountered in
+the tested temporary Colab environment.
+
+Restart the Python session after installation.
+
+Run the training script with its training and validation
+CSV files available under data/.
+
+### Verified execution evidence
+
+Verification date: December 4, 2026.
+
+Local environment:
+
+- Ubuntu WSL
+- Python 3.14.4
+- PyTorch 2.15.0+cpu
+- main.py startup and API health check passed.
+- train.py dataset precheck passed.
+
+Google Colab environment:
+
+- Python 3.13.16
+- Tesla T4 GPU
+- PyTorch 2.14.1+cu130
+- Transformers 4.57.6
+- PEFT 0.22.0
+- Accelerate 1.16.0
+- SacreBLEU 2.6.0
+- CUDA computation and required library imports passed.
+- Dependency consistency check passed.
+- train.py smoke-test subprocess completed successfully.
+
+### Reproducibility limitations
+
+The standalone train.py is a consolidated implementation
+of the historical mT5 training procedure.
+
+The diagnostic test verifies a limited training operation,
+not reproduction of the complete 15-epoch experiment.
+
+Historical NLLB training scripts are retained separately.
+
+A complete fresh repository clone and installation test
+remains to be verified.
+
+The full original training experiments were not repeated,
+and existing deployed checkpoints were not replaced.
+
+The system is a research prototype. Translation accuracy
+is not guaranteed, and measured neural inference latency
+exceeds the project's 300 ms target.
