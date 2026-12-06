@@ -1,0 +1,815 @@
+{
+  "source": "Team_13_Full_Translation_Review.xlsx: Train sheet, 1050 aligned pairs",
+  "rule_method": "Step 125 one-token alignment support >=3, consistency >=0.85",
+  "directions": {
+    "Virac_to_Pandan": {
+      "aldaw": {
+        "target": "ardaw",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0326"
+      },
+      "amoy": {
+        "target": "hangop",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0482"
+      },
+      "ang": {
+        "target": "yu",
+        "support": 479,
+        "total_aligned": 483,
+        "consistency": 0.9917,
+        "example_id": "T0053"
+      },
+      "asin": {
+        "target": "buda",
+        "support": 10,
+        "total_aligned": 10,
+        "consistency": 1.0,
+        "example_id": "T0382"
+      },
+      "balkonahe": {
+        "target": "beranda",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0926"
+      },
+      "dai": {
+        "target": "mii",
+        "support": 127,
+        "total_aligned": 136,
+        "consistency": 0.9338,
+        "example_id": "T0051"
+      },
+      "dakulang": {
+        "target": "kadakor",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0153"
+      },
+      "estorya": {
+        "target": "istorya",
+        "support": 61,
+        "total_aligned": 61,
+        "consistency": 1.0,
+        "example_id": "T0057"
+      },
+      "galayat": {
+        "target": "gatahol",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0062"
+      },
+      "galiwanag": {
+        "target": "galudab",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0297"
+      },
+      "gatunog": {
+        "target": "gahuruni",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0737"
+      },
+      "gikan": {
+        "target": "hari",
+        "support": 11,
+        "total_aligned": 11,
+        "consistency": 1.0,
+        "example_id": "T0895"
+      },
+      "halani": {
+        "target": "harani",
+        "support": 59,
+        "total_aligned": 59,
+        "consistency": 1.0,
+        "example_id": "T0032"
+      },
+      "hali": {
+        "target": "hari",
+        "support": 16,
+        "total_aligned": 16,
+        "consistency": 1.0,
+        "example_id": "T0161"
+      },
+      "kakaiba": {
+        "target": "lain",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0329"
+      },
+      "korál": {
+        "target": "bakod",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0062"
+      },
+      "lampara": {
+        "target": "gasera",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0781"
+      },
+      "laog": {
+        "target": "loog",
+        "support": 8,
+        "total_aligned": 8,
+        "consistency": 1.0,
+        "example_id": "T0163"
+      },
+      "madiklom": {
+        "target": "madulom",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0771"
+      },
+      "maisihan": {
+        "target": "maaraman",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0053"
+      },
+      "maripot": {
+        "target": "malipot",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0032"
+      },
+      "nag-estorya": {
+        "target": "nag-istorya",
+        "support": 15,
+        "total_aligned": 15,
+        "consistency": 1.0,
+        "example_id": "T0229"
+      },
+      "nagdangog": {
+        "target": "nagdungog",
+        "support": 16,
+        "total_aligned": 17,
+        "consistency": 0.9412,
+        "example_id": "T0085"
+      },
+      "nagkasundo": {
+        "target": "nagkauruyon",
+        "support": 19,
+        "total_aligned": 19,
+        "consistency": 1.0,
+        "example_id": "T0330"
+      },
+      "nagpapahinga": {
+        "target": "gapahingaro",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0972"
+      },
+      "nagtuwang": {
+        "target": "nakatabang",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0233"
+      },
+      "nahihiling": {
+        "target": "nakikita",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0898"
+      },
+      "nahiling": {
+        "target": "nakita",
+        "support": 22,
+        "total_aligned": 25,
+        "consistency": 0.88,
+        "example_id": "T0098"
+      },
+      "nakahiling": {
+        "target": "nakita",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0752"
+      },
+      "nakasiradong": {
+        "target": "nakasaradong",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T1039"
+      },
+      "nakulbaan": {
+        "target": "igkurutob-kutoban",
+        "support": 10,
+        "total_aligned": 10,
+        "consistency": 1.0,
+        "example_id": "T0461"
+      },
+      "ngata": {
+        "target": "tayon",
+        "support": 19,
+        "total_aligned": 19,
+        "consistency": 1.0,
+        "example_id": "T0056"
+      },
+      "pag-estorya": {
+        "target": "pag-istorya",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0942"
+      },
+      "pagkadangog": {
+        "target": "pagkadungog",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0904"
+      },
+      "pagkahuman": {
+        "target": "pakatapos",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0874"
+      },
+      "pagkislap": {
+        "target": "kislap",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0471"
+      },
+      "paglaog-laog": {
+        "target": "paglaog-loog",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0656"
+      },
+      "pagsira": {
+        "target": "pagsarado",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0730"
+      },
+      "pagtuktok": {
+        "target": "pagkatok",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0081"
+      },
+      "pintuan": {
+        "target": "purtahan",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0730"
+      },
+      "pwertahan": {
+        "target": "purtahan",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0098"
+      },
+      "sain": {
+        "target": "siin",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0633"
+      },
+      "salamin": {
+        "target": "salming",
+        "support": 12,
+        "total_aligned": 12,
+        "consistency": 1.0,
+        "example_id": "T0745"
+      },
+      "salog": {
+        "target": "sarog",
+        "support": 25,
+        "total_aligned": 26,
+        "consistency": 0.9615,
+        "example_id": "T0195"
+      },
+      "salong": {
+        "target": "sadong",
+        "support": 20,
+        "total_aligned": 21,
+        "consistency": 0.9524,
+        "example_id": "T0156"
+      },
+      "samo": {
+        "target": "amo",
+        "support": 14,
+        "total_aligned": 15,
+        "consistency": 0.9333,
+        "example_id": "T0157"
+      },
+      "siradong": {
+        "target": "nakasaradong",
+        "support": 9,
+        "total_aligned": 10,
+        "consistency": 0.9,
+        "example_id": "T0158"
+      },
+      "sumunod": {
+        "target": "masunod",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0804"
+      },
+      "sunod": {
+        "target": "masunod",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0895"
+      },
+      "taong": {
+        "target": "tahong",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0848"
+      },
+      "tarangkahan": {
+        "target": "trangkahan",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0706"
+      },
+      "tawo": {
+        "target": "taho",
+        "support": 12,
+        "total_aligned": 12,
+        "consistency": 1.0,
+        "example_id": "T0171"
+      },
+      "tawong": {
+        "target": "tahong",
+        "support": 21,
+        "total_aligned": 21,
+        "consistency": 1.0,
+        "example_id": "T0188"
+      },
+      "tinalman": {
+        "target": "ighingunay",
+        "support": 11,
+        "total_aligned": 11,
+        "consistency": 1.0,
+        "example_id": "T0154"
+      }
+    },
+    "Pandan_to_Virac": {
+      "amo": {
+        "target": "samo",
+        "support": 14,
+        "total_aligned": 14,
+        "consistency": 1.0,
+        "example_id": "T0124"
+      },
+      "ardaw": {
+        "target": "aldaw",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0326"
+      },
+      "babaye": {
+        "target": "babayi",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0191"
+      },
+      "bahagi": {
+        "target": "parte",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0060"
+      },
+      "bakod": {
+        "target": "korál",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0062"
+      },
+      "baray": {
+        "target": "halong",
+        "support": 12,
+        "total_aligned": 12,
+        "consistency": 1.0,
+        "example_id": "T0792"
+      },
+      "beranda": {
+        "target": "balkonahe",
+        "support": 7,
+        "total_aligned": 8,
+        "consistency": 0.875,
+        "example_id": "T0926"
+      },
+      "dae": {
+        "target": "dai",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0006"
+      },
+      "dili": {
+        "target": "dai",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0437"
+      },
+      "gahuruni": {
+        "target": "gatunog",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0737"
+      },
+      "galudab": {
+        "target": "galiwanag",
+        "support": 9,
+        "total_aligned": 10,
+        "consistency": 0.9,
+        "example_id": "T0297"
+      },
+      "gatahol": {
+        "target": "galayat",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0062"
+      },
+      "gin-istoryahan": {
+        "target": "pinag-estoryahan",
+        "support": 8,
+        "total_aligned": 8,
+        "consistency": 1.0,
+        "example_id": "T0231"
+      },
+      "hangop": {
+        "target": "amoy",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0482"
+      },
+      "harani": {
+        "target": "halani",
+        "support": 59,
+        "total_aligned": 60,
+        "consistency": 0.9833,
+        "example_id": "T0032"
+      },
+      "igkurutob-kutoban": {
+        "target": "nakulbaan",
+        "support": 10,
+        "total_aligned": 11,
+        "consistency": 0.9091,
+        "example_id": "T0461"
+      },
+      "iistorya": {
+        "target": "iestorya",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0469"
+      },
+      "ikan": {
+        "target": "may",
+        "support": 38,
+        "total_aligned": 39,
+        "consistency": 0.9744,
+        "example_id": "T0009"
+      },
+      "ilahad": {
+        "target": "iestorya",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0495"
+      },
+      "inistorya": {
+        "target": "inestorya",
+        "support": 14,
+        "total_aligned": 14,
+        "consistency": 1.0,
+        "example_id": "T0776"
+      },
+      "istorya": {
+        "target": "estorya",
+        "support": 60,
+        "total_aligned": 61,
+        "consistency": 0.9836,
+        "example_id": "T0070"
+      },
+      "iwata": {
+        "target": "gamgam",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0737"
+      },
+      "kadakor": {
+        "target": "dakulang",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0153"
+      },
+      "kislap": {
+        "target": "pagkislap",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0471"
+      },
+      "lain": {
+        "target": "kakaiba",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0329"
+      },
+      "loog": {
+        "target": "laog",
+        "support": 8,
+        "total_aligned": 8,
+        "consistency": 1.0,
+        "example_id": "T0163"
+      },
+      "maaraman": {
+        "target": "maisihan",
+        "support": 9,
+        "total_aligned": 9,
+        "consistency": 1.0,
+        "example_id": "T0053"
+      },
+      "madulom": {
+        "target": "madiklom",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0771"
+      },
+      "magdungog": {
+        "target": "magdangog",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0940"
+      },
+      "maing": {
+        "target": "daing",
+        "support": 8,
+        "total_aligned": 8,
+        "consistency": 1.0,
+        "example_id": "T0167"
+      },
+      "malipot": {
+        "target": "maripot",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0032"
+      },
+      "mii": {
+        "target": "dai",
+        "support": 127,
+        "total_aligned": 142,
+        "consistency": 0.8944,
+        "example_id": "T0051"
+      },
+      "nadungog": {
+        "target": "nadangog",
+        "support": 16,
+        "total_aligned": 16,
+        "consistency": 1.0,
+        "example_id": "T0164"
+      },
+      "nag-istorya": {
+        "target": "nag-estorya",
+        "support": 15,
+        "total_aligned": 15,
+        "consistency": 1.0,
+        "example_id": "T0229"
+      },
+      "nagdungog": {
+        "target": "nagdangog",
+        "support": 16,
+        "total_aligned": 16,
+        "consistency": 1.0,
+        "example_id": "T0085"
+      },
+      "nagliligid": {
+        "target": "nagrorolyo",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0508"
+      },
+      "nagtaram": {
+        "target": "nagsabi",
+        "support": 5,
+        "total_aligned": 5,
+        "consistency": 1.0,
+        "example_id": "T0178"
+      },
+      "nakadungog": {
+        "target": "nakadangog",
+        "support": 27,
+        "total_aligned": 27,
+        "consistency": 1.0,
+        "example_id": "T0046"
+      },
+      "nakatabang": {
+        "target": "nagtuwang",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0233"
+      },
+      "nakikita": {
+        "target": "nahihiling",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0898"
+      },
+      "nalumdoman": {
+        "target": "nagilumduman",
+        "support": 8,
+        "total_aligned": 8,
+        "consistency": 1.0,
+        "example_id": "T0941"
+      },
+      "namo": {
+        "target": "mi",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0127"
+      },
+      "paano": {
+        "target": "pano",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0072"
+      },
+      "paaram": {
+        "target": "babala",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0004"
+      },
+      "pag-istorya": {
+        "target": "pag-estorya",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0942"
+      },
+      "pagkadungog": {
+        "target": "pagkadangog",
+        "support": 7,
+        "total_aligned": 7,
+        "consistency": 1.0,
+        "example_id": "T0904"
+      },
+      "pagkatok": {
+        "target": "pagtuktok",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0081"
+      },
+      "paglagapak": {
+        "target": "lagapak",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0046"
+      },
+      "paglaog-loog": {
+        "target": "paglaog-laog",
+        "support": 4,
+        "total_aligned": 4,
+        "consistency": 1.0,
+        "example_id": "T0656"
+      },
+      "pagsarado": {
+        "target": "pagsira",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0730"
+      },
+      "paros": {
+        "target": "hangin",
+        "support": 12,
+        "total_aligned": 12,
+        "consistency": 1.0,
+        "example_id": "T0733"
+      },
+      "sadong": {
+        "target": "salong",
+        "support": 20,
+        "total_aligned": 20,
+        "consistency": 1.0,
+        "example_id": "T0156"
+      },
+      "salming": {
+        "target": "salamin",
+        "support": 12,
+        "total_aligned": 14,
+        "consistency": 0.8571,
+        "example_id": "T0745"
+      },
+      "sarog": {
+        "target": "salog",
+        "support": 25,
+        "total_aligned": 25,
+        "consistency": 1.0,
+        "example_id": "T0195"
+      },
+      "siin": {
+        "target": "sain",
+        "support": 3,
+        "total_aligned": 3,
+        "consistency": 1.0,
+        "example_id": "T0633"
+      },
+      "taho": {
+        "target": "tawo",
+        "support": 12,
+        "total_aligned": 12,
+        "consistency": 1.0,
+        "example_id": "T0171"
+      },
+      "taram": {
+        "target": "sabi",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0327"
+      },
+      "tayon": {
+        "target": "ngata",
+        "support": 19,
+        "total_aligned": 19,
+        "consistency": 1.0,
+        "example_id": "T0056"
+      },
+      "tighuna": {
+        "target": "naisip",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0876"
+      },
+      "trangkahan": {
+        "target": "tarangkahan",
+        "support": 6,
+        "total_aligned": 6,
+        "consistency": 1.0,
+        "example_id": "T0706"
+      },
+      "yu": {
+        "target": "ang",
+        "support": 479,
+        "total_aligned": 496,
+        "consistency": 0.9657,
+        "example_id": "T0053"
+      }
+    }
+  }
+}

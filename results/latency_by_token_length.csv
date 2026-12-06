@@ -1,0 +1,13 @@
+﻿model,direction,token_length_group,test_cases,mean_latency_ms,median_latency_ms,minimum_latency_ms,maximum_latency_ms
+mt5,Pandan_to_Virac,17-32,31,1729.55,1785.0,1182.4,2152.2
+mt5,Pandan_to_Virac,33-48,175,2457.12,2400.9,1601.2,3289.6
+mt5,Pandan_to_Virac,49-64,19,3576.36,3517.7,3269.0,4049.2
+mt5,Virac_to_Pandan,17-32,35,1723.41,1790.8,1193.3,1996.3
+mt5,Virac_to_Pandan,33-48,175,2509.27,2427.4,1914.3,3561.8
+mt5,Virac_to_Pandan,49-64,15,3704.29,3668.7,3437.6,4232.9
+nllb,Pandan_to_Virac,01-16,5,12585.58,12877.5,11604.0,13463.5
+nllb,Pandan_to_Virac,17-32,206,20587.32,20136.9,13942.9,29496.0
+nllb,Pandan_to_Virac,33-48,14,30015.18,29837.25,26577.4,33803.7
+nllb,Virac_to_Pandan,01-16,5,15702.26,13908.1,11996.5,25875.2
+nllb,Virac_to_Pandan,17-32,205,28487.23,27204.6,14662.3,46799.7
+nllb,Virac_to_Pandan,33-48,15,46178.97,48719.0,32808.1,58787.4

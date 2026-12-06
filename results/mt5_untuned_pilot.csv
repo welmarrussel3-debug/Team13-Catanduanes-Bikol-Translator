@@ -1,0 +1,5 @@
+﻿model,direction,row_id,source_text,reference,prediction,latency_ms
+mt5_untuned,Virac_to_Pandan,1,Mas naging mahinapot ako kaysa natakot pano sa  manungod sa luma na kahoy na tarangkahan.,An paaram manungod sa gurang na trangkahan na kahoy nagpa-curious saako imbes na magpa-hadit.,<extra_id_0> Pandan Bikol to Pandan,1358.58
+mt5_untuned,Virac_to_Pandan,2,Nautro ang babala manungod sa agihan sa salog habang nagaestorya kami.,An paaram manungod sa tawiran sa salog inulit-ulit habang kami nag-uulay.,<extra_id_0> Pandan Bikol to Pandan,960.72
+mt5_untuned,Pandan_to_Virac,1,An paaram manungod sa gurang na trangkahan na kahoy nagpa-curious saako imbes na magpa-hadit.,Mas naging mahinapot ako kaysa natakot pano sa  manungod sa luma na kahoy na tarangkahan.,<extra_id_0> Pandan Bikol to Virac,937.66
+mt5_untuned,Pandan_to_Virac,2,An paaram manungod sa tawiran sa salog inulit-ulit habang kami nag-uulay.,Nautro ang babala manungod sa agihan sa salog habang nagaestorya kami.,<extra_id_0> to Virac Bikol,817.92

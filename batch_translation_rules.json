@@ -1,0 +1,5353 @@
+{
+  "Virac_to_Pandan": {
+    "word_rules": {
+      "dai": "mii",
+      "salog": "sarog",
+      "ang": "yu",
+      "nagdangog": "nagdungog",
+      "maripot": "malipot",
+      "halani": "harani",
+      "maisihan": "maaraman",
+      "ngata": "tayon",
+      "estorya": "istorya",
+      "galayat": "gatahol",
+      "korál": "bakod",
+      "pagtuktok": "pagkatok",
+      "nahiling": "nakita",
+      "pwertahan": "purtahan",
+      "salong": "sadong",
+      "dakulang": "kadakor",
+      "tinalman": "ighingunay",
+      "samo": "amo",
+      "siradong": "nakasaradong",
+      "hali": "hari",
+      "laog": "loog",
+      "tawo": "taho",
+      "tawong": "tahong",
+      "nag-estorya": "nag-istorya",
+      "nagtuwang": "nakatabang",
+      "galiwanag": "galudab",
+      "aldaw": "ardaw",
+      "kakaiba": "lain",
+      "nagkasundo": "nagkauruyon",
+      "asin": "buda",
+      "nakulbaan": "igkurutob-kutoban",
+      "pagkislap": "kislap",
+      "amoy": "hangop",
+      "sain": "siin",
+      "paglaog-laog": "paglaog-loog",
+      "tarangkahan": "trangkahan",
+      "pagsira": "pagsarado",
+      "pintuan": "purtahan",
+      "gatunog": "gahuruni",
+      "salamin": "salming",
+      "nakahiling": "nakita",
+      "madiklom": "madulom",
+      "lampara": "gasera",
+      "sumunod": "masunod",
+      "taong": "tahong",
+      "pagkahuman": "pakatapos",
+      "gikan": "hari",
+      "sunod": "masunod",
+      "nahihiling": "nakikita",
+      "pagkadangog": "pagkadungog",
+      "balkonahe": "beranda",
+      "pag-estorya": "pag-istorya",
+      "nagpapahinga": "gapahingaro",
+      "nakasiradong": "nakasaradong"
+    },
+    "context_rules": [
+      {
+        "source": [
+          "maripot"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "malipot"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "maripot"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "malipot"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "lagapak"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "paglagapak"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "pa",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "gusto",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "maisihan"
+        ],
+        "side": "left",
+        "anchor": "mong",
+        "target": [
+          "maaraman"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "maisihan"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "maaraman"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "galayat"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "gatahol"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "galayat"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "gatahol"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "pagkatapos"
+        ],
+        "side": "left",
+        "anchor": "bitis",
+        "target": [
+          "pakatapos"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pagtuktok"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "pagkatok"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "left",
+        "anchor": "kandilang",
+        "target": [
+          "mii"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "pantay",
+        "target": [
+          "mii"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "left",
+        "anchor": "enot",
+        "target": [
+          "mii"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "maipaliwanag",
+        "target": [
+          "mii"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "dating",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang",
+          "kakaibang"
+        ],
+        "side": "left",
+        "anchor": "nangyari",
+        "target": [
+          "yu",
+          "lain",
+          "na"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dakulang"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "kadakor"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "dakulang"
+        ],
+        "side": "right",
+        "anchor": "atensiyon",
+        "target": [
+          "kadakor"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "tinalman"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "ighingunay"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "iestorya",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "balita",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ang",
+          "kakaibang"
+        ],
+        "side": "left",
+        "anchor": "awat",
+        "target": [
+          "yu",
+          "lain",
+          "na"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "laog"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "loog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "laog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "loog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "hinapot"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "ighingunay"
+        ],
+        "support": 24
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "eksena",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "leksiyong",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "nag-estorya",
+          "ang",
+          "palaestorya"
+        ],
+        "side": "left",
+        "anchor": "maluyang",
+        "target": [
+          "nag-istorya",
+          "yu",
+          "tagaistorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nag-estorya",
+          "ang",
+          "palaestorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nag-istorya",
+          "yu",
+          "tagaistorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "pano",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "karakter",
+        "target": [
+          "ning"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ninda",
+        "target": [
+          "yu"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "salong"
+        ],
+        "side": "right",
+        "anchor": "posibleng",
+        "target": [
+          "sadong"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "natapos",
+        "target": [
+          "yu",
+          "istorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ang",
+          "estorya"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "yu",
+          "istorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "magsurat",
+        "target": [
+          "ning",
+          "istorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kang",
+          "estorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "ning",
+          "istorya"
+        ],
+        "support": 27
+      },
+      {
+        "source": [
+          "nag-estorya"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "nag-istorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nag-estorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nag-istorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "kang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "parte",
+        "target": [
+          "ning",
+          "istorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "posibilidad",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ngata"
+        ],
+        "side": "right",
+        "anchor": "mahalaga",
+        "target": [
+          "tayon"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "mahalaga",
+        "target": [
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "right",
+        "anchor": "mga",
+        "target": [
+          "ning"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "maimahinar",
+        "target": [
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "kang",
+          "palaestorya",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "inilarawan",
+        "target": [
+          "ning",
+          "tagaistorya",
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "detalye",
+        "target": [
+          "ning",
+          "istorya"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nag-estorya",
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "pamilya",
+        "target": [
+          "nag-istorya",
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "pagdangog",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "right",
+        "anchor": "pagbisita",
+        "target": [
+          "ning"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "hinapot",
+        "target": [
+          "ning"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "halani"
+        ],
+        "side": "left",
+        "anchor": "lugar",
+        "target": [
+          "harani"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kakaibang"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "lain",
+          "na"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "mangyayari",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "yu"
+        ],
+        "support": 38
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "nangyari",
+        "target": [
+          "ning"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "aldaw"
+        ],
+        "side": "left",
+        "anchor": "nakaaging",
+        "target": [
+          "ardaw"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "interpretasyon",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "nagilumduman",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "katapusan",
+        "target": [
+          "ning"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "ning"
+        ],
+        "support": 17
+      },
+      {
+        "source": [
+          "kakaiba"
+        ],
+        "side": "left",
+        "anchor": "baging",
+        "target": [
+          "lain"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "kakaiba"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "lain"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ako",
+        "target": [
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "left",
+        "anchor": "maski",
+        "target": [
+          "mii"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "nagkasundo"
+        ],
+        "side": "left",
+        "anchor": "kami",
+        "target": [
+          "nagkauruyon"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nagkasundo"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nagkauruyon"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tawong"
+        ],
+        "side": "left",
+        "anchor": "ibang",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tawong"
+        ],
+        "side": "right",
+        "anchor": "nag-iinterpretar",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "nag-iinterpretar",
+        "target": [
+          "ning"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "maapektuhan",
+        "target": [
+          "ning"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "adlaw-adlaw",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "itatalam",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tawong"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tawong"
+        ],
+        "side": "right",
+        "anchor": "nababahala",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "left",
+        "anchor": "tanganing",
+        "target": [
+          "mii"
+        ],
+        "support": 13
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "paliwanag",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "galiwanag"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "galudab"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "galiwanag"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "galudab"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "nangyari",
+        "target": [
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "mabawasan",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pinag-estoryahan",
+          "kang"
+        ],
+        "side": "left",
+        "anchor": "habang",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pinag-estoryahan",
+          "kang"
+        ],
+        "side": "right",
+        "anchor": "iba",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "dapat"
+        ],
+        "side": "right",
+        "anchor": "siyasaton",
+        "target": [
+          "madyag",
+          "na"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "sinikap",
+          "kong",
+          "magin"
+        ],
+        "side": "right",
+        "anchor": "kalmado",
+        "target": [
+          "igtestingan",
+          "ko",
+          "na",
+          "maging"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "asin"
+        ],
+        "side": "left",
+        "anchor": "takot",
+        "target": [
+          "buda"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "asin"
+        ],
+        "side": "right",
+        "anchor": "pag-usisa",
+        "target": [
+          "buda"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "magbutang",
+          "ning",
+          "sadiri"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "sinong",
+          "mabutang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "magbutang",
+          "ning",
+          "sadiri"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "sinong",
+          "mabutang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang",
+          "pagkaaram"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "yu",
+          "pagkaikan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nakulbaan"
+        ],
+        "side": "right",
+        "anchor": "ako",
+        "target": [
+          "igkurutob-kutoban"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "pagkislap"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "kislap"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pagkislap"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "kislap"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "siradong"
+        ],
+        "side": "right",
+        "anchor": "tindahan",
+        "target": [
+          "nakasaradong"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "halani"
+        ],
+        "side": "left",
+        "anchor": "nagpakita",
+        "target": [
+          "harani"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "babaguhon",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "paraistorya",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "diyalogo",
+        "target": [
+          "yu",
+          "istorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "estorya"
+        ],
+        "side": "right",
+        "anchor": "sana",
+        "target": [
+          "istorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nadangog"
+        ],
+        "side": "right",
+        "anchor": "mo",
+        "target": [
+          "nadungog"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ebidensiya",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ngata"
+        ],
+        "side": "right",
+        "anchor": "iba-iba",
+        "target": [
+          "tayon",
+          "ta"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "iba-iba",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "interpretasyon",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tawo"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "taho"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "ibukod",
+        "target": [
+          "yu",
+          "istorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pinag-estoryahan"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "gin-istoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pinag-estoryahan"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "gin-istoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "mismo",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "nakaeksperyensiya",
+        "target": [
+          "yu"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "mi",
+        "target": [
+          "mii"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tawong"
+        ],
+        "side": "right",
+        "anchor": "iba",
+        "target": [
+          "tahong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "nagkalat",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "tsismis",
+        "target": [
+          "yu"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "side": "left",
+        "anchor": "natapos",
+        "target": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "gabos",
+        "target": [
+          "mii"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "side": "left",
+        "anchor": "magalang",
+        "target": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "side": "right",
+        "anchor": "mi",
+        "target": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "paglaog-laog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "paglaog-loog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tarangkahan"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "trangkahan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tarangkahan"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "trangkahan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nakadangog"
+        ],
+        "side": "right",
+        "anchor": "ka",
+        "target": [
+          "nakadungog"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "natakot",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "anino",
+        "target": [
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "nakalag",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nahiling"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "nakita"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "dahilan",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "salamin"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "salming"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "nagdadagdag",
+        "target": [
+          "mii"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "salog"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "sarog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "siradong"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "nakasaradong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "madiklom"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "madulom"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "may"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "ikan",
+          "akong"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nagdangog"
+        ],
+        "side": "right",
+        "anchor": "si",
+        "target": [
+          "nagdungog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "inestorya"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "inistorya"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "babala",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "lampara"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "gasera"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "lampara"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "gasera"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "salamin"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "salming"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nag-estorya"
+        ],
+        "side": "right",
+        "anchor": "si",
+        "target": [
+          "nag-istorya"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "samo"
+        ],
+        "side": "left",
+        "anchor": "lolo",
+        "target": [
+          "sa",
+          "amo"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "samo"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "sa",
+          "amo"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "sumunod"
+        ],
+        "side": "left",
+        "anchor": "mga",
+        "target": [
+          "masunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "sumunod"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "masunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ibinukod",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "alamat",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "mas",
+        "target": [
+          "yu"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nakadangog"
+        ],
+        "side": "left",
+        "anchor": "parasirang",
+        "target": [
+          "nakadungog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakadangog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "nakadungog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "halani"
+        ],
+        "side": "left",
+        "anchor": "bato",
+        "target": [
+          "harani"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "sinuri",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "pakiusapan",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nagkasundo"
+        ],
+        "side": "right",
+        "anchor": "kami",
+        "target": [
+          "nagkauruyon"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "taong"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "taong"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "tahong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ipaliwanag",
+        "target": [
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "nagbabanggit",
+        "target": [
+          "mii"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "pagkahuman"
+        ],
+        "side": "right",
+        "anchor": "nakahanap",
+        "target": [
+          "pakatapos"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "naisip"
+        ],
+        "side": "left",
+        "anchor": "inot",
+        "target": [
+          "tighuna"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "dapat",
+        "target": [
+          "mii"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "naghiro",
+          "ang",
+          "lampara"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "naghiwas",
+          "yu",
+          "gasera"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gikan"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "hari"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "sunod"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "masunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "sunod"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "masunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pagkadangog"
+        ],
+        "side": "left",
+        "anchor": "ako",
+        "target": [
+          "pagkadungog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pagkadangog"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "pagkadungog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "dai",
+          "pamilyar"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "lain"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "dai",
+          "pamilyar"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "lain"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "may"
+        ],
+        "side": "right",
+        "anchor": "nagpaliwanag",
+        "target": [
+          "ikan"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "nagdangog"
+        ],
+        "side": "right",
+        "anchor": "kami",
+        "target": [
+          "nagdungog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "iba-ibang"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "lain-lain",
+          "na"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "iba-ibang"
+        ],
+        "side": "right",
+        "anchor": "opinyon",
+        "target": [
+          "lain-lain",
+          "na"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "gagawing",
+          "katatawanan",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "igagibong",
+          "kaguguro",
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "gagawing",
+          "katatawanan",
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "takot",
+        "target": [
+          "igagibong",
+          "kaguguro",
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kakaibang"
+        ],
+        "side": "right",
+        "anchor": "mensahe",
+        "target": [
+          "lain",
+          "na"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "buot",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "paghibi"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "pag",
+          "iyak"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "hatinggabi"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "gitnang",
+          "gabi"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "balkonahe"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "beranda"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pag-estorya"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "pag-istorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "pag-estorya"
+        ],
+        "side": "right",
+        "anchor": "niya",
+        "target": [
+          "pag-istorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nahiling"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "nakita"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "gikan"
+        ],
+        "side": "left",
+        "anchor": "paratanom",
+        "target": [
+          "hari"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "daing",
+          "tawo"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "baray"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "gikan"
+        ],
+        "side": "left",
+        "anchor": "bisita",
+        "target": [
+          "hari"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nagpapahinga"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "gapahingaro"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nagpapahinga"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "gapahingaro"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "nakasurat",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ibinutang",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "dai"
+        ],
+        "side": "right",
+        "anchor": "mawala",
+        "target": [
+          "mii"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "pamilya",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "mi",
+          "ang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "masabutan",
+        "target": [
+          "namo",
+          "yu",
+          "istorya"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "nahanap"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "nakita"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "hali"
+        ],
+        "side": "right",
+        "anchor": "daw",
+        "target": [
+          "hari"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "ikinumpara",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "mi",
+          "ang"
+        ],
+        "side": "right",
+        "anchor": "duwang",
+        "target": [
+          "namo",
+          "yu"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "kang"
+        ],
+        "side": "right",
+        "anchor": "tsismis",
+        "target": [
+          "ning"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang"
+        ],
+        "side": "left",
+        "anchor": "nagbago",
+        "target": [
+          "yu"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "inestorya"
+        ],
+        "side": "right",
+        "anchor": "utro",
+        "target": [
+          "inistorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "kang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "bersiyon",
+        "target": [
+          "ning",
+          "istorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ang",
+          "estorya"
+        ],
+        "side": "left",
+        "anchor": "markahan",
+        "target": [
+          "yu",
+          "istorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nakasiradong"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "nakasaradong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakasiradong"
+        ],
+        "side": "right",
+        "anchor": "bodega",
+        "target": [
+          "nakasaradong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "kakaibang"
+        ],
+        "side": "right",
+        "anchor": "tunog",
+        "target": [
+          "lain",
+          "na"
+        ],
+        "support": 5
+      }
+    ]
+  },
+  "Pandan_to_Virac": {
+    "word_rules": {
+      "paaram": "babala",
+      "dae": "dai",
+      "ikan": "may",
+      "malipot": "maripot",
+      "harani": "halani",
+      "istorya": "estorya",
+      "salming": "salamin",
+      "nakadungog": "nakadangog",
+      "paglagapak": "lagapak",
+      "mii": "dai",
+      "yu": "ang",
+      "maaraman": "maisihan",
+      "tayon": "ngata",
+      "bahagi": "parte",
+      "gatahol": "galayat",
+      "bakod": "korál",
+      "paano": "pano",
+      "pagkatok": "pagtuktok",
+      "beranda": "balkonahe",
+      "nagdungog": "nagdangog",
+      "amo": "samo",
+      "namo": "mi",
+      "kadakor": "dakulang",
+      "sadong": "salong",
+      "loog": "laog",
+      "nadungog": "nadangog",
+      "maing": "daing",
+      "taho": "tawo",
+      "nagtaram": "nagsabi",
+      "babaye": "babayi",
+      "sarog": "salog",
+      "nag-istorya": "nag-estorya",
+      "gin-istoryahan": "pinag-estoryahan",
+      "nakatabang": "nagtuwang",
+      "galudab": "galiwanag",
+      "ardaw": "aldaw",
+      "taram": "sabi",
+      "lain": "kakaiba",
+      "dili": "dai",
+      "igkurutob-kutoban": "nakulbaan",
+      "iistorya": "iestorya",
+      "kislap": "pagkislap",
+      "hangop": "amoy",
+      "ilahad": "iestorya",
+      "nagliligid": "nagrorolyo",
+      "siin": "sain",
+      "paglaog-loog": "paglaog-laog",
+      "trangkahan": "tarangkahan",
+      "pagsarado": "pagsira",
+      "paros": "hangin",
+      "iwata": "gamgam",
+      "gahuruni": "gatunog",
+      "madulom": "madiklom",
+      "inistorya": "inestorya",
+      "baray": "halong",
+      "tighuna": "naisip",
+      "nakikita": "nahihiling",
+      "pagkadungog": "pagkadangog",
+      "magdungog": "magdangog",
+      "nalumdoman": "nagilumduman",
+      "pag-istorya": "pag-estorya"
+    },
+    "context_rules": [
+      {
+        "source": [
+          "ikan"
+        ],
+        "side": "right",
+        "anchor": "mga",
+        "target": [
+          "may"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "taho",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "minsan",
+        "target": [
+          "tawong",
+          "nagaestorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "malipot"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "maripot"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "malipot"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "maripot"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakadungog"
+        ],
+        "side": "right",
+        "anchor": "ako",
+        "target": [
+          "nakadangog"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "paglagapak"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "lagapak"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "dai"
+        ],
+        "support": 31
+      },
+      {
+        "source": [
+          "paghaluon",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "gustong",
+        "target": [
+          "ipaghalo",
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "paghaluon",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pagtubod",
+        "target": [
+          "ipaghalo",
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "pa",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "gusto",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "maaraman"
+        ],
+        "side": "left",
+        "anchor": "mong",
+        "target": [
+          "maisihan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "maaraman"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "maisihan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "hiningunay",
+          "ko"
+        ],
+        "side": "right",
+        "anchor": "kung",
+        "target": [
+          "naghapot",
+          "ako"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tayon"
+        ],
+        "side": "right",
+        "anchor": "partikular",
+        "target": [
+          "ngata"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tayon"
+        ],
+        "side": "left",
+        "anchor": "kung",
+        "target": [
+          "ngata"
+        ],
+        "support": 15
+      },
+      {
+        "source": [
+          "gatahol"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "galayat"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "gatahol"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "galayat"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "maging",
+          "maingat"
+        ],
+        "side": "left",
+        "anchor": "para",
+        "target": [
+          "mag-ingat"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pakatapos"
+        ],
+        "side": "left",
+        "anchor": "bitis",
+        "target": [
+          "pagkatapos"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pakatapos"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "pagkatapos"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pagkatok"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "pagtuktok"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pagkatok"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "pagtuktok"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "kandilang",
+        "target": [
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "pantay",
+        "target": [
+          "dai"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "nahiling"
+        ],
+        "support": 13
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "nahiling"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "enot",
+        "target": [
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "maipaliwanag",
+        "target": [
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "iba",
+        "target": [
+          "ang"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "yu",
+          "lain",
+          "na"
+        ],
+        "side": "left",
+        "anchor": "nangyari",
+        "target": [
+          "ang",
+          "kakaibang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu",
+          "lain",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "pangyayari",
+        "target": [
+          "ang",
+          "kakaibang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "harani"
+        ],
+        "side": "left",
+        "anchor": "pangyayari",
+        "target": [
+          "halani"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "kadakor"
+        ],
+        "side": "right",
+        "anchor": "atensiyon",
+        "target": [
+          "dakulang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "iestorya",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pangyayari",
+        "target": [
+          "ang"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "amo"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "samo"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "yu",
+          "nakita"
+        ],
+        "side": "left",
+        "anchor": "ibukod",
+        "target": [
+          "ang",
+          "nahiling"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu",
+          "nakita"
+        ],
+        "side": "right",
+        "anchor": "mi",
+        "target": [
+          "ang",
+          "nahiling"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "harani"
+        ],
+        "side": "left",
+        "anchor": "akong",
+        "target": [
+          "halani"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu",
+          "lain",
+          "na"
+        ],
+        "side": "left",
+        "anchor": "awat",
+        "target": [
+          "ang",
+          "kakaibang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "kami",
+        "target": [
+          "dai"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "mi",
+        "target": [
+          "ang"
+        ],
+        "support": 17
+      },
+      {
+        "source": [
+          "loog"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "laog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "loog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "laog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pinsan",
+        "target": [
+          "ang"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "sarog"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "salog"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "eksena",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "leksiyong",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "nag-istorya",
+          "yu",
+          "tagaistorya"
+        ],
+        "side": "left",
+        "anchor": "maluyang",
+        "target": [
+          "nag-estorya",
+          "ang",
+          "palaestorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nag-istorya",
+          "yu",
+          "tagaistorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nag-estorya",
+          "ang",
+          "palaestorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "pano",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "left",
+        "anchor": "karakter",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "napansin",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ninda",
+        "target": [
+          "ang"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "sadong"
+        ],
+        "side": "right",
+        "anchor": "posibleng",
+        "target": [
+          "salong"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "natapos",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ning",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "magsurat",
+        "target": [
+          "kang",
+          "estorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nag-istorya"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "nag-estorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nag-istorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nag-estorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "posibilidad",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "tayon"
+        ],
+        "side": "right",
+        "anchor": "mahalaga",
+        "target": [
+          "ngata"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "mahalaga",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "katapusan",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "maimahinar",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "ning",
+          "tagaistorya",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "inilarawan",
+        "target": [
+          "kang",
+          "palaestorya",
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ning",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "detalye",
+        "target": [
+          "kang",
+          "estorya"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nag-istorya",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pamilya",
+        "target": [
+          "nag-estorya",
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pagdangog",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "pagbisita",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "harani"
+        ],
+        "side": "left",
+        "anchor": "lugar",
+        "target": [
+          "halani"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "mangyayari",
+        "target": [
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "ang"
+        ],
+        "support": 38
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "left",
+        "anchor": "nangyari",
+        "target": [
+          "kang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "nakaaging",
+        "target": [
+          "kang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ardaw"
+        ],
+        "side": "left",
+        "anchor": "nakaaging",
+        "target": [
+          "aldaw"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "taram"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "sabi"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "interpretasyon",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "nagilumduman",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "kang"
+        ],
+        "support": 17
+      },
+      {
+        "source": [
+          "lain"
+        ],
+        "side": "left",
+        "anchor": "baging",
+        "target": [
+          "kakaiba"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "lain"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "kakaiba"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "maski",
+        "target": [
+          "dai"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "nagkauruyon"
+        ],
+        "side": "left",
+        "anchor": "kami",
+        "target": [
+          "nagkasundo"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nagkauruyon"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "nagkasundo"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "left",
+        "anchor": "ibang",
+        "target": [
+          "tawong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "right",
+        "anchor": "nag-iinterpretar",
+        "target": [
+          "tawong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "left",
+        "anchor": "nag-iinterpretar",
+        "target": [
+          "kang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "left",
+        "anchor": "maapektuhan",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "adlaw-adlaw",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "itatalam",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "right",
+        "anchor": "nababahala",
+        "target": [
+          "tawong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "tanganing",
+        "target": [
+          "dai"
+        ],
+        "support": 13
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "paliwanag",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "galudab"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "galiwanag"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "mabawasan",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "habang",
+        "target": [
+          "pinag-estoryahan",
+          "kang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "iba",
+        "target": [
+          "pinag-estoryahan",
+          "kang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ikan",
+          "nagtaram"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "may",
+          "nagsabi"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "enot",
+        "target": [
+          "sa"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dili"
+        ],
+        "side": "left",
+        "anchor": "pero",
+        "target": [
+          "dai"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dili"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "dai"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "madyag",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "siyasaton",
+        "target": [
+          "dapat"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "napagdesisyonan",
+          "namo"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "nagdesisyon",
+          "kami"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nadungog"
+        ],
+        "side": "left",
+        "anchor": "maski",
+        "target": [
+          "nadangog"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "na",
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "na",
+          "yu",
+          "istorya"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "masigurado",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "siyasaton",
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "masigurado",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "mga",
+        "target": [
+          "siyasaton",
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "magsabay",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "igkurutob-kutoban"
+        ],
+        "side": "right",
+        "anchor": "ako",
+        "target": [
+          "nakulbaan"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "gusto",
+          "na"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "gustong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gusto",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "gustong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "sinong",
+          "mabutang"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "magbutang",
+          "ning",
+          "sadiri"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "sinong",
+          "mabutang"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "magbutang",
+          "ning",
+          "sadiri"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ning",
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "peligro",
+        "target": [
+          "nang",
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ning",
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "kaipuhan",
+        "target": [
+          "nang",
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu",
+          "pagkaikan"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "ang",
+          "pagkaaram"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dugang",
+          "na",
+          "kaaraman"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "mas",
+          "dakul"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "dugang",
+          "na",
+          "kaaraman"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "mas",
+          "dakul"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "ikan",
+          "kaya",
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "simpleng",
+        "target": [
+          "posible",
+          "daw",
+          "na",
+          "may"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "left",
+        "anchor": "mga",
+        "target": [
+          "tawong"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "right",
+        "anchor": "natakot",
+        "target": [
+          "tawong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kislap"
+        ],
+        "side": "left",
+        "anchor": "biglang",
+        "target": [
+          "pagkislap"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "kislap"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "pagkislap"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakasaradong"
+        ],
+        "side": "right",
+        "anchor": "tindahan",
+        "target": [
+          "siradong"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "harani"
+        ],
+        "side": "left",
+        "anchor": "nagpakita",
+        "target": [
+          "halani"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "mensahe",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "babaguhon",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "naghalani",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "paraistorya",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "imahe",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "istorya"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "estorya"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "paglaom",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "diyalogo",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "istorya"
+        ],
+        "side": "right",
+        "anchor": "sana",
+        "target": [
+          "estorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nadungog"
+        ],
+        "side": "right",
+        "anchor": "mo",
+        "target": [
+          "nadangog"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ebidensiya",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tayon",
+          "ta"
+        ],
+        "side": "right",
+        "anchor": "iba-iba",
+        "target": [
+          "ngata"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "iba-iba",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "interpretasyon",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "taho"
+        ],
+        "side": "right",
+        "anchor": "manungod",
+        "target": [
+          "tawo"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "ibukod",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gin-istoryahan"
+        ],
+        "side": "left",
+        "anchor": "may",
+        "target": [
+          "pinag-estoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gin-istoryahan"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "pinag-estoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "mismo",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "nakaeksperyensiya",
+        "target": [
+          "ang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "mi",
+        "target": [
+          "dai"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "right",
+        "anchor": "iba",
+        "target": [
+          "tawong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "nagkalat",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "tsismis",
+        "target": [
+          "ang"
+        ],
+        "support": 11
+      },
+      {
+        "source": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "side": "left",
+        "anchor": "natapos",
+        "target": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "gabos",
+        "target": [
+          "dai"
+        ],
+        "support": 12
+      },
+      {
+        "source": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "side": "left",
+        "anchor": "magalang",
+        "target": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu",
+          "pag-istoryahan"
+        ],
+        "side": "right",
+        "anchor": "mi",
+        "target": [
+          "ang",
+          "pag-estoryahan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "paglaog-loog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "paglaog-laog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakadungog"
+        ],
+        "side": "right",
+        "anchor": "ka",
+        "target": [
+          "nakadangog"
+        ],
+        "support": 10
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "natakot",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ikan"
+        ],
+        "side": "right",
+        "anchor": "simpleng",
+        "target": [
+          "may"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "pasilyong",
+          "maing",
+          "taho"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "daing",
+          "tawo",
+          "na",
+          "pasilyo"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "paros"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "hangin"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "anino",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "nakalag",
+        "target": [
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "nahiling"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "right",
+        "anchor": "ninda",
+        "target": [
+          "nahiling"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "dahilan",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "salming"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "salamin"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "nagdadagdag",
+        "target": [
+          "dai"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "sarog"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "salog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakasaradong"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "siradong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "madulom"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "madiklom"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "kahulugan",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "daw",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "kahulugan",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "pangaturugan",
+        "target": [
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nagdungog"
+        ],
+        "side": "right",
+        "anchor": "si",
+        "target": [
+          "nagdangog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "inistorya"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "inestorya"
+        ],
+        "support": 14
+      },
+      {
+        "source": [
+          "inistorya"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "inestorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "babala",
+        "target": [
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "baray"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "halong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "baray"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "halong"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nag-istorya"
+        ],
+        "side": "right",
+        "anchor": "si",
+        "target": [
+          "nag-estorya"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "sa",
+          "amo"
+        ],
+        "side": "left",
+        "anchor": "lolo",
+        "target": [
+          "samo"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "masunod"
+        ],
+        "side": "left",
+        "anchor": "mga",
+        "target": [
+          "sumunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ibinukod",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "alamat",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "mas",
+        "target": [
+          "ang"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "nakadungog"
+        ],
+        "side": "left",
+        "anchor": "parasirang",
+        "target": [
+          "nakadangog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "nakadungog"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "nakadangog"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "harani"
+        ],
+        "side": "left",
+        "anchor": "bato",
+        "target": [
+          "halani"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "sinuri",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "pakiusapan",
+        "target": [
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "tahong"
+        ],
+        "side": "right",
+        "anchor": "may",
+        "target": [
+          "taong"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ipaliwanag",
+        "target": [
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "nagbabanggit",
+        "target": [
+          "dai"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "pakatapos"
+        ],
+        "side": "right",
+        "anchor": "nakahanap",
+        "target": [
+          "pagkahuman"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "tighuna"
+        ],
+        "side": "left",
+        "anchor": "inot",
+        "target": [
+          "naisip"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "tighuna"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "naisip"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "dapat",
+        "target": [
+          "dai"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "naghiwas",
+          "yu",
+          "gasera"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "naghiro",
+          "ang",
+          "lampara"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "masunod"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "sunod"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pagkadungog"
+        ],
+        "side": "left",
+        "anchor": "ako",
+        "target": [
+          "pagkadangog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pagkadungog"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "pagkadangog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ikan"
+        ],
+        "side": "left",
+        "anchor": "kang",
+        "target": [
+          "may"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "ikan"
+        ],
+        "side": "right",
+        "anchor": "nagpaliwanag",
+        "target": [
+          "may"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "nagdungog"
+        ],
+        "side": "right",
+        "anchor": "kami",
+        "target": [
+          "nagdangog"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "lain-lain",
+          "na"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "iba-ibang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "lain-lain",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "opinyon",
+        "target": [
+          "iba-ibang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "igagibong",
+          "kaguguro",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ko",
+        "target": [
+          "gagawing",
+          "katatawanan",
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "igagibong",
+          "kaguguro",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "takot",
+        "target": [
+          "gagawing",
+          "katatawanan",
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "lain",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "mensahe",
+        "target": [
+          "kakaibang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "buot",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "pag",
+          "iyak"
+        ],
+        "side": "left",
+        "anchor": "ning",
+        "target": [
+          "paghibi"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "pag",
+          "iyak"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "paghibi"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gitnang",
+          "gabi"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "hatinggabi"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "magdungog"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "magdangog"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "magdungog"
+        ],
+        "side": "right",
+        "anchor": "nang",
+        "target": [
+          "magdangog"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nalumdoman"
+        ],
+        "side": "left",
+        "anchor": "mga",
+        "target": [
+          "nagilumduman"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "nalumdoman"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "nagilumduman"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "pag-istorya"
+        ],
+        "side": "left",
+        "anchor": "sa",
+        "target": [
+          "pag-estorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "pag-istorya"
+        ],
+        "side": "right",
+        "anchor": "niya",
+        "target": [
+          "pag-estorya"
+        ],
+        "support": 6
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "right",
+        "anchor": "ning",
+        "target": [
+          "nahiling"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "hari"
+        ],
+        "side": "left",
+        "anchor": "paratanom",
+        "target": [
+          "gikan"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "baray"
+        ],
+        "side": "right",
+        "anchor": "na",
+        "target": [
+          "daing",
+          "tawo"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "gapahingaro"
+        ],
+        "side": "left",
+        "anchor": "na",
+        "target": [
+          "nagpapahinga"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "gapahingaro"
+        ],
+        "side": "right",
+        "anchor": "sa",
+        "target": [
+          "nagpapahinga"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "nakasurat",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ibinutang",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "mii"
+        ],
+        "side": "right",
+        "anchor": "mawala",
+        "target": [
+          "dai"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "pamilya",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "namo",
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "masabutan",
+        "target": [
+          "mi",
+          "ang",
+          "estorya"
+        ],
+        "support": 9
+      },
+      {
+        "source": [
+          "nakita"
+        ],
+        "side": "right",
+        "anchor": "ko",
+        "target": [
+          "nahanap"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "hari"
+        ],
+        "side": "right",
+        "anchor": "daw",
+        "target": [
+          "hali"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "ikinumpara",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "namo",
+          "yu"
+        ],
+        "side": "right",
+        "anchor": "duwang",
+        "target": [
+          "mi",
+          "ang"
+        ],
+        "support": 8
+      },
+      {
+        "source": [
+          "ning"
+        ],
+        "side": "right",
+        "anchor": "tsismis",
+        "target": [
+          "kang"
+        ],
+        "support": 4
+      },
+      {
+        "source": [
+          "yu"
+        ],
+        "side": "left",
+        "anchor": "nagbago",
+        "target": [
+          "ang"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "inistorya"
+        ],
+        "side": "right",
+        "anchor": "utro",
+        "target": [
+          "inestorya"
+        ],
+        "support": 7
+      },
+      {
+        "source": [
+          "yu",
+          "istorya"
+        ],
+        "side": "left",
+        "anchor": "markahan",
+        "target": [
+          "ang",
+          "estorya"
+        ],
+        "support": 5
+      },
+      {
+        "source": [
+          "lain",
+          "na"
+        ],
+        "side": "right",
+        "anchor": "tunog",
+        "target": [
+          "kakaibang"
+        ],
+        "support": 5
+      }
+    ]
+  }
+}
