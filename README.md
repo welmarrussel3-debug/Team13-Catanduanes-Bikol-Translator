@@ -477,3 +477,37 @@ and existing deployed checkpoints were not replaced.
 The system is a research prototype. Translation accuracy
 is not guaranteed, and measured neural inference latency
 exceeds the project's 300 ms target.
+
+## Pretrained Models, Licenses, and Modifications
+
+This project was developed by Team 13 for academic research and educational purposes.
+
+### Original Pretrained Models
+
+| Model | Original Source | License |
+|---|---|---|
+| mT5-base | [Google](https://huggingface.co/google/mt5-base) | Apache 2.0 |
+| mBART-50 | [Meta](https://huggingface.co/facebook/mbart-large-50) | MIT |
+| NLLB-200 Distilled 600M | [Meta](https://huggingface.co/facebook/nllb-200-distilled-600M) | CC BY-NC 4.0 |
+
+### Project Modifications
+
+Team 13 fine-tuned the pretrained models using Low-Rank Adaptation (LoRA) and a locally prepared English, Virac, and Pandan parallel corpus.
+
+- mT5: Fine-tuned for four translation directions using language-specific prompts.
+- mBART: Fine-tuned during experimental model development.
+- NLLB: Fine-tuned for bidirectional Virac and Pandan translation. The corrected model incorporates distinct dialect identifiers, trainable dialect-token embeddings, and expanded attention adaptation.
+
+The original pretrained models remain subject to their respective licenses. Team 13 does not claim ownership of the original pretrained models.
+
+NLLB-derived materials are restricted to noncommercial use under the applicable CC BY-NC 4.0 license.
+
+### License References
+
+- Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- MIT: https://opensource.org/license/mit
+- CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+
+Original copyright notices, applicable license texts, and attribution requirements must be retained when redistributing model-derived materials.
+
+The dataset and trained adapters may only be distributed when the necessary data permissions and applicable license conditions have been satisfied.
